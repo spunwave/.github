@@ -13,6 +13,8 @@ Bench instruments for the NI myDAQ, and power profiling with the Nordic PPK2: os
 
 ### gpuq · early
 
+<img src="gpuq-icon.svg" alt="" width="56" align="left">
+
 Share a GPU on Linux without running out of VRAM. Jobs wait until they fit, and gpuq can make room by unloading a model or stopping a service. Works with Ollama, llama.cpp, vLLM, ComfyUI, Docker and any command, on AMD and NVIDIA.<br>
 [Source](https://github.com/spunwave/gpuq) · [Latest release](https://github.com/spunwave/gpuq/releases/latest) · [AUR](https://aur.archlinux.org/packages/gpuq)
 
